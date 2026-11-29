@@ -3,7 +3,7 @@
 import json, os, html
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs")
-WA = ""  # номер магазина 77XXXXXXXXX
+WA = "77064140330"
 IG = "https://www.instagram.com/lumea_flore_/"
 GIS = "https://2gis.kz/almaty/search/%D0%96%D0%B0%D0%BC%D0%B1%D1%8B%D0%BB%D0%B0%20172%D0%B2"
 
