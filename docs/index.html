@@ -1,286 +1,105 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Lumea Flore — букеты с доставкой по Алматы</title>
-<meta name="description" content="Lumea Flore — авторские букеты из роз, пионов и хризантем в брендированной упаковке. Заказ с доставкой по Алматы в пару кликов.">
-<script>document.documentElement.classList.add("js")</script>
+<meta name="description" content="Авторские букеты из роз, пионов и хризантем в фирменной упаковке. Заказ онлайн с доставкой по Алматы.">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Florist","name":"Lumea Flore","address":{"@type":"PostalAddress","addressLocality":"Алматы","addressCountry":"KZ"},"sameAs":["https://instagram.com/lumea_flore_"]}
-</script>
-<style>
-:root{--bg:#F7F4EF;--card:#fff;--ink:#1C2433;--muted:#5F6673;--navy:#1F3354;--navy2:#2B4570;--gold:#B08D57;--blush:#E9C9C1;--line:#E3DDD3}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Manrope",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Cormorant",Georgia,serif;font-weight:600;line-height:1.05}
-a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-button{font-family:inherit}
-
-header{position:sticky;top:0;z-index:20;background:rgba(247,244,239,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;justify-content:space-between;height:62px}
-.logo{font-family:"Cormorant",serif;font-size:27px;font-weight:600;letter-spacing:.06em;text-decoration:none;color:var(--navy)}
-.logo i{font-style:italic;font-weight:500;color:var(--gold)}
-nav{display:flex;gap:24px;font-size:15px}
-nav a{text-decoration:none;color:var(--muted)}
-nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font:600 15px "Manrope",sans-serif;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
-.btn:active{transform:scale(.97)}
-.btn-navy{background:var(--navy);color:#fff}
-.btn-navy:hover{background:var(--navy2)}
-.btn-line{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
-.hd .btn{padding:9px 16px;font-size:14px}
-@media(max-width:760px){nav{display:none}}
-
-.hero{padding:36px 0 56px}
-.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
-.hero h1{font-size:clamp(44px,7.5vw,82px);color:var(--navy)}
-.hero h1 em{font-weight:500;color:var(--gold)}
-.lead{font-size:18px;color:var(--muted);margin:18px 0 26px;max-width:28em}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero-img{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/4.4;background:var(--blush)}
-.hero-img img{width:100%;height:100%;object-fit:cover;display:block}
-.tag{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);border-radius:14px;padding:10px 14px;font-size:14px}
-.tag b{display:block;font-family:"Cormorant",serif;font-size:21px;color:var(--navy)}
-@media(max-width:820px){.hero-grid{grid-template-columns:1fr;gap:26px}.hero-img{order:-1;aspect-ratio:4/3.6}}
-
-.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.perks h3{font-size:22px;color:var(--navy);margin-bottom:4px}
-.perks p{font-size:15px;color:var(--muted)}
-@media(max-width:760px){.perks{grid-template-columns:1fr;gap:16px}}
-
-section.block{padding:64px 0}
-.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
-.sec-h h2{font-size:clamp(36px,5.5vw,54px);color:var(--navy)}
-.sec-h p{color:var(--muted);max-width:30em}
-.filters{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}
-.filters::-webkit-scrollbar{display:none}
-.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 15px;font:500 14px "Manrope",sans-serif;cursor:pointer;color:var(--ink)}
-.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
-.frow{display:grid;gap:8px;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-@media(max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:680px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.card .row{flex-direction:column;align-items:stretch}.add{width:100%;padding:9px}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.card .ph{aspect-ratio:1/1;overflow:hidden;background:var(--blush)}
-.card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.card:hover img{transform:scale(1.04)}
-.card .bd{padding:12px 13px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
-.card h3{font-size:20px}
-.card p{font-size:13px;color:var(--muted);flex:1}
-.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px}
-.price{font-weight:600;font-size:15px;white-space:nowrap}
-.add{border:0;background:#EEF1F6;color:var(--navy);border-radius:999px;padding:7px 12px;font:600 13px "Manrope",sans-serif;cursor:pointer;white-space:nowrap}
-.add.in{background:var(--navy);color:#fff}
-.badge{position:absolute;margin:10px;background:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600;color:var(--navy)}
-.empty{color:var(--muted);padding:20px 0}
-
-.order{background:var(--navy);color:#EEF1F6}
-.order-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
-.order h2{font-size:clamp(36px,5.5vw,54px);color:#fff;margin-bottom:12px}
-.order .note{color:#C3CBDA}
-.sum{margin-top:22px;background:rgba(255,255,255,.07);border-radius:16px;padding:16px}
-.sum h3{font-size:22px;color:#fff;margin-bottom:8px}
-.sum ul{list-style:none;display:grid;gap:8px;font-size:15px}
-.sum li{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.sum .qty{display:flex;align-items:center;gap:8px}
-.sum .qty button{width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;cursor:pointer}
-.sum .tot{border-top:1px solid rgba(255,255,255,.18);margin-top:10px;padding-top:10px;font-weight:600;display:flex;justify-content:space-between}
-.sum .none{color:#C3CBDA;font-size:15px}
-form{background:var(--card);color:var(--ink);border-radius:20px;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-label{display:grid;gap:6px;font-size:13px;color:var(--muted)}
-.full{grid-column:1/-1}
-input,select,textarea{font:16px "Manrope",sans-serif;padding:12px 13px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
-textarea{resize:vertical;min-height:74px}
-.seg{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px}
-.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:9px;font:600 14px "Manrope",sans-serif;cursor:pointer;color:var(--muted)}
-.seg button.on{background:#fff;color:var(--navy);box-shadow:0 1px 3px rgba(0,0,0,.08)}
-.check{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--ink)}
-.check input{width:18px;height:18px}
-form .btn{grid-column:1/-1;padding:15px}
-.hidden{display:none!important}
-@media(max-width:860px){.order-grid{grid-template-columns:1fr}}
-@media(max-width:480px){form{grid-template-columns:1fr}}
-
-details{border-bottom:1px solid var(--line);padding:16px 0}
-summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);margin-top:8px}
-
-footer{padding:36px 0 110px;color:var(--muted);font-size:14px}
-.ft{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.demo{font-size:12px;opacity:.8}
-
-.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;max-width:560px;margin:0 auto;background:var(--ink);color:#fff;border-radius:18px;padding:12px 12px 12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 10px 30px rgba(0,0,0,.25);transform:translateY(150%);transition:transform .25s}
-.bar.show{transform:none}
-.bar small{display:block;color:#B4BCCB;font-size:12px}
-.bar b{font-size:17px}
-.bar .btn{background:#fff;color:var(--navy)}
-
-.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
-.js .reveal.vis{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-
-<header>
-  <div class="wrap hd">
-    <a class="logo" href="#">LUMEA <i>flore</i></a>
-    <nav><a href="#catalog">Букеты</a><a href="#order">Оформить заказ</a><a href="#faq">Вопросы</a></nav>
-    <a class="btn btn-navy" href="#catalog">Выбрать букет</a>
+<body data-root="">
+<div class="ann" role="region" aria-label="Объявления"><div class="wrap"><p class="ann-msg" id="ann"></p></div></div>
+<header class="hdr">
+  <div class="wrap hdr-top">
+    <div class="hdr-l">
+      <button class="burger" id="burger" type="button" aria-label="Меню"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+      <a class="hdr-info" href="about.html"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-kz="Алматы бойынша жеткізу">Доставка по Алматы</span><span><span data-kz="Кез келген уақытта онлайн тапсырыс">Заказ онлайн в любое время</span></span></a>
+    </div>
+    <a class="logo" href="index.html" aria-label="Lumea Flore — главная"><span class="logo-box">LUMEA</span><span class="logo-sub">FLORE · FLOWERS · ALMATY</span></a>
+    <div class="hdr-r">
+      <div class="lang" role="group" aria-label="Язык"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="kz">KZ</button></div>
+      <a class="ico" href="gift-finder.html" aria-label="Подобрать букет" title="Букет за 30 секунд"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v8h14v-8M12 8v12M12 8S10 3 7.5 4.5 9 8 12 8zm0 0s2-5 4.5-3.5S15 8 12 8z"/></svg></a>
+      <a class="ico" href="cart.html" aria-label="Корзина"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="cnt" id="cnt"></span></a>
+    </div>
   </div>
+  <nav class="nav wrap" aria-label="Разделы"><div><a href="catalog.html"><span data-kz="Барлық шоқтар">Все букеты</span></a><div class="mega"><div class="wrap"><div><h6><span data-kz="Каталог">Каталог</span></h6><ul><li><a href="catalog.html"><span data-kz="Барлық шоқтар">Все букеты</span></a></li><li><a href="roses.html"><span data-kz="Раушандар">Розы</span></a></li><li><a href="mixed.html"><span data-kz="Аралас гүл шоқтары">Сборные букеты</span></a></li><li><a href="in-box.html"><span data-kz="Қораптағы">В коробке</span></a></li><li><a href="peonies.html"><span data-kz="Пиондар">Пионы</span></a></li></ul></div><div><h6><span data-kz="Бюджет бойынша">По бюджету</span></h6><ul><li><a href="catalog.html?max=20000"><span data-kz="20 000 ₸-ге дейін">До 20 000 ₸</span></a></li><li><a href="catalog.html?min=20000&max=30000"><span data-kz="20 000–30 000 ₸">20 000–30 000 ₸</span></a></li><li><a href="catalog.html?min=30000&max=40000"><span data-kz="30 000–40 000 ₸">30 000–40 000 ₸</span></a></li><li><a href="catalog.html?min=40000"><span data-kz="40 000 ₸-ден бастап">От 40 000 ₸</span></a></li></ul></div><div><h6><span data-kz="Ерекше">Особенное</span></h6><ul><li><a href="gift-finder.html"><span data-kz="30 секундта гүл шоғы">Букет за 30 секунд</span></a></li><li><a href="p/bouquet.html"><span data-kz="Бюджетке сай гүл шоғы">Букет под бюджет</span></a></li><li><a href="in-box.html"><span data-kz="Қораптағы гүлдер">Цветы в коробке</span></a></li></ul></div><div class="feat"><a href="p/kak-ona.html"><img src="img/b7.webp" alt="" loading="lazy"><span data-kz="Хит: «Ол сияқты»">Хит: «Как она»</span></a><a href="in-box.html"><img src="img/b5.webp" alt="" loading="lazy"><span data-kz="Қораптағы гүлдер">Цветы в коробке</span></a></div></div></div></div><div><a href="roses.html"><span data-kz="Раушандар">Розы</span></a></div><div><a href="mixed.html"><span data-kz="Аралас">Сборные</span></a></div><div><a href="in-box.html"><span data-kz="Қорапта">В коробке</span></a></div><div><a href="peonies.html"><span data-kz="Пиондар">Пионы</span></a></div><div><a href="p/bouquet.html"><span data-kz="Бюджетке сай">Под ваш бюджет</span></a></div><div><a href="delivery.html"><span data-kz="Жеткізу">Доставка</span></a></div></nav>
 </header>
-
+<div class="drawer" id="drawer" aria-hidden="true"><div class="bg" data-close></div><div class="pane"><button class="x" type="button" data-close aria-label="Закрыть">✕</button><nav><a href="catalog.html"><span data-kz="Барлық шоқтар">Все букеты</span></a><a href="roses.html"><span data-kz="Раушандар">Розы</span></a><a href="mixed.html"><span data-kz="Аралас">Сборные</span></a><a href="in-box.html"><span data-kz="Қорапта">В коробке</span></a><a href="peonies.html"><span data-kz="Пиондар">Пионы</span></a><a href="gift-finder.html"><span data-kz="30 секундта гүл шоғы">Букет за 30 секунд</span></a><a href="delivery.html"><span data-kz="Жеткізу">Доставка</span></a><a href="about.html"><span data-kz="Біз туралы және байланыс">О нас и контакты</span></a></nav>
+<div class="meta"><span data-kz="Алматы бойынша гүл жеткізу">Доставка цветов по Алматы</span><br><a class="u" href="https://wa.me/"><span data-kz="WhatsApp-қа жазу">Написать в WhatsApp</span></a></div></div></div>
 <main>
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
-      <h1>Цветы, которые<br><em>скажут за вас</em></h1>
-      <p class="lead">Авторские букеты из роз, пионов и хризантем в нашей фирменной упаковке. Выберите букет, укажите дату и адрес — мы доставим его по Алматы.</p>
-      <div class="cta">
-        <a class="btn btn-navy" href="#catalog">Смотреть букеты</a>
-        <a class="btn btn-line" href="#order">Заказать свой</a>
-      </div>
-    </div>
-    <div class="hero-img">
-      <img src="img/b5.webp" alt="Французские розы с эвкалиптом в фирменной коробке" fetchpriority="high">
-      <div class="tag"><b>Французские розы</b>в фирменной коробке · 21 000 ₸</div>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="perks" style="margin-top:44px">
-      <div class="reveal"><h3>Фирменная упаковка</h3><p>Брендированные коробки, бумага и атласные ленты — букет выглядит как подарок с первой секунды.</p></div>
-      <div class="reveal"><h3>Открытка с вашими словами</h3><p>Напишите текст при заказе — флорист вложит открытку в букет.</p></div>
-      <div class="reveal"><h3>Заказ за минуту</h3><p>Без переписки: выберите букет, дату и адрес — заявка сразу уйдёт флористу.</p></div>
-    </div>
-  </div>
+
+<section class="hero" aria-label="Главное">
+  <div class="slides" id="slides"><div class="slide on"><div class="pics"><img src="img/l/b7.webp" alt=""><img src="img/l/b5.webp" alt=""><img src="img/l/b2.webp" alt=""></div><div class="txt"><h2><span data-kz="Авторлық гүл шоқтары">Авторские букеты</span></h2><a href="catalog.html"><span data-kz="Шоқтарды көру">Смотреть букеты</span></a></div></div><div class="slide"><div class="pics"><img src="img/l/b4.webp" alt="" loading="lazy"><img src="img/l/b1.webp" alt="" loading="lazy"><img src="img/l/b7.webp" alt="" loading="lazy"></div><div class="txt"><h2><span data-kz="Фирмалық қаптамадағы раушандар">Розы в фирменной упаковке</span></h2><a href="roses.html"><span data-kz="Раушан таңдау">Выбрать розы</span></a></div></div><div class="slide"><div class="pics"><img src="img/l/b6.webp" alt="" loading="lazy"><img src="img/l/b3.webp" alt="" loading="lazy"><img src="img/l/b8.webp" alt="" loading="lazy"></div><div class="txt"><h2><span data-kz="Аралас гүл шоқтары">Сборные букеты</span></h2><a href="mixed.html"><span data-kz="Көру">Смотреть</span></a></div></div></div>
+  <button class="harr l" type="button" data-sl="-1" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="harr r" type="button" data-sl="1" aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <div class="dots" id="dots"><button type="button" class="on" aria-label="Слайд 1"></button><button type="button" class="" aria-label="Слайд 2"></button><button type="button" class="" aria-label="Слайд 3"></button></div>
 </section>
 
-<section class="block" id="catalog" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-h">
-      <h2>Букеты</h2>
-      <p>Цены указаны за готовый букет. Нажмите «В заказ» — и переходите к оформлению.</p>
-    </div>
-    <div class="frow">
-      <div class="filters" id="fType"></div>
-      <div class="filters" id="fBudget"></div>
-    </div>
-    <div class="grid" id="grid"></div>
-  </div>
+<section class="blk"><div class="wrap">
+  <div class="rail-h"><h2 class="h-sec"><span data-kz="Lumea picks: апта хиттері">Lumea picks: хиты недели</span></h2>
+    <div class="rail-ctrl"><button type="button" data-rail="-1" aria-label="Назад"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-rail="1" aria-label="Вперёд"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+  <div class="rail" id="rail"><a class="tile" href="p/kak-ona.html" data-price="41000" data-pop="10" data-cats="roses"><div class="ph"><img src="img/b7.webp" alt="Букет «Как она»" loading="lazy"><span class="flag"><span data-kz="Хит">Хит</span></span></div><div class="nm"><span data-kz="«Ол сияқты» гүл шоғы">Букет «Как она»</span></div><div class="pr"><span data-kz="41 000 ₸">41 000 ₸</span></div></a><a class="tile" href="p/french-roses.html" data-price="21000" data-pop="9" data-cats="roses in-box"><div class="ph"><img src="img/b5.webp" alt="Французские розы в коробке" loading="lazy"><span class="flag"><span data-kz="Қорапта">В коробке</span></span></div><div class="nm"><span data-kz="Қораптағы француз раушандары">Французские розы в коробке</span></div><div class="pr"><span data-kz="21 000 ₸">21 000 ₸</span></div></a><a class="tile" href="p/teplye-priznaniya.html" data-price="15000" data-pop="9" data-cats="mixed"><div class="ph"><img src="img/b3.webp" alt="Букет для тёплых признаний" loading="lazy"><span class="flag"><span data-kz="Ашықхат сыйлыққа">Открытка в подарок</span></span></div><div class="nm"><span data-kz="Жылы сезімдерге арналған шоқ">Букет для тёплых признаний</span></div><div class="pr"><span data-kz="15 000 ₸">15 000 ₸</span></div></a><a class="tile" href="p/eileen.html" data-price="20700" data-pop="8" data-cats="roses"><div class="ph"><img src="img/b4.webp" alt="Кустовые розы «Эйлин»" loading="lazy"></div><div class="nm"><span data-kz="«Эйлин» бұталы раушандары">Кустовые розы «Эйлин»</span></div><div class="pr"><span data-kz="20 700 ₸">20 700 ₸</span></div></a><a class="tile" href="p/nezhneyshiy.html" data-price="18900" data-pop="8" data-cats="roses"><div class="ph"><img src="img/b1.webp" alt="Нежнейший букет" loading="lazy"></div><div class="nm"><span data-kz="Ең нәзік гүл шоғы">Нежнейший букет</span></div><div class="pr"><span data-kz="18 900 ₸">18 900 ₸</span></div></a><a class="tile" href="p/aromatnye-piony.html" data-price="37500" data-pop="8" data-cats="peonies"><div class="ph"><img src="img/b8.webp" alt="Ароматные пионы" loading="lazy"><span class="flag"><span data-kz="Маусымдық">Сезонный</span></span></div><div class="nm"><span data-kz="Хош иісті пиондар">Ароматные пионы</span></div><div class="pr"><span data-kz="37 500 ₸">37 500 ₸</span></div></a><a class="tile" href="p/persikovoe-oblako.html" data-price="32900" data-pop="7" data-cats="mixed"><div class="ph"><img src="img/b6.webp" alt="Персиковое облако" loading="lazy"></div><div class="nm"><span data-kz="Шабдалы бұлты">Персиковое облако</span></div><div class="pr"><span data-kz="32 900 ₸">32 900 ₸</span></div></a><a class="tile" href="p/rozy-i-hrizantemy.html" data-price="15000" data-pop="7" data-cats="mixed"><div class="ph"><img src="img/b2.webp" alt="Розы и хризантемы" loading="lazy"></div><div class="nm"><span data-kz="Раушандар мен хризантемалар">Розы и хризантемы</span></div><div class="pr"><span data-kz="15 000 ₸">15 000 ₸</span></div></a></div>
+</div></section>
+
+<section class="blk" style="padding-top:0"><div class="wrap"><div class="cats"><a class="cat" href="roses.html"><div class="ph"><img src="img/b4.webp" alt="" loading="lazy"></div><b><span data-kz="Раушандар">Розы</span></b><span data-kz="Көру">Смотреть</span></a><a class="cat" href="mixed.html"><div class="ph"><img src="img/b6.webp" alt="" loading="lazy"></div><b><span data-kz="Аралас гүл шоқтары">Сборные букеты</span></b><span data-kz="Көру">Смотреть</span></a><a class="cat" href="in-box.html"><div class="ph"><img src="img/b5.webp" alt="" loading="lazy"></div><b><span data-kz="Қораптағы">В коробке</span></b><span data-kz="Көру">Смотреть</span></a><a class="cat" href="peonies.html"><div class="ph"><img src="img/b8.webp" alt="" loading="lazy"></div><b><span data-kz="Пиондар">Пионы</span></b><span data-kz="Көру">Смотреть</span></a></div></div></section>
+
+<section class="band">
+  <p class="k"><span data-kz="қай шоқты таңдарыңызды білмейсіз бе?">не знаете, какой букет выбрать?</span></p>
+  <h2 class="h-big"><span data-kz="30 секундта гүл шоғы">Букет за 30 секунд</span></h2>
+  <p><span data-kz="Үш сұраққа жауап беріңіз — кімге, қандай себеппен және қанша сомаға. Біз гүл шоғы мен ашықхат мәтінін ұсынамыз.">Ответьте на три вопроса — кому, по какому поводу и на какую сумму. Мы предложим букет и текст открытки.</span></p>
+  <a class="btn" href="gift-finder.html"><span data-kz="Шоқ таңдау">Подобрать букет</span></a>
 </section>
 
-<section class="block order" id="order">
-  <div class="wrap order-grid">
-    <div>
-      <h2>Оформить заказ</h2>
-      <p class="note">Заполните форму — готовый заказ откроется в WhatsApp. Флорист ответит, подтвердит детали и время доставки.</p>
-      <div class="sum" id="sum"></div>
-    </div>
-    <form id="form" novalidate>
-      <div class="full seg" id="mode"><button type="button" class="on" data-m="delivery">Доставка</button><button type="button" data-m="pickup">Самовывоз</button></div>
-      <label>Дата<input type="date" name="date" required></label>
-      <label>Время<select name="slot"><option>09:00–12:00</option><option>12:00–15:00</option><option selected>15:00–18:00</option><option>18:00–21:00</option></select></label>
-      <label class="full dl">Адрес доставки<input name="addr" placeholder="Улица, дом, квартира"></label>
-      <label class="dl">Имя получателя<input name="rname" placeholder="Кому букет"></label>
-      <label class="dl">Телефон получателя<input name="rphone" type="tel" placeholder="+7 ___ ___ __ __"></label>
-      <label class="full">Текст открытки<textarea name="card" placeholder="С днём рождения, мама! Люблю тебя ❤"></textarea></label>
-      <label class="full check dl"><input type="checkbox" name="anon"> Доставить анонимно — не говорить, от кого букет</label>
-      <label class="full">Ваше имя<input name="name" placeholder="Как к вам обращаться"></label>
-      <button class="btn btn-navy" type="submit">Отправить заказ в WhatsApp</button>
-    </form>
+<section class="blk"><div class="wrap">
+  <h2 class="h-big" style="text-align:center;margin-bottom:34px"><span data-kz="Lumea Flore әлемі">Мир Lumea Flore</span></h2>
+  <div class="ed">
+    <div><a href="p/bouquet.html" class="ph"><img src="img/l/b6.webp" alt="" loading="lazy"></a><h3><span data-kz="Бюджетіңізге сай шоқ">Букет под ваш бюджет</span></h3><p><span data-kz="Соманы және сүйікті гүлдерді айтыңыз — флорист авторлық шоқ жинайды.">Назовите сумму и любимые цветы — флорист соберёт авторский букет.</span></p><a class="link" href="p/bouquet.html"><span data-kz="Тапсырыс беру">Заказать</span></a></div>
+    <div><a href="cart.html" class="ph"><img src="img/l/b3.webp" alt="" loading="lazy"></a><h3><span data-kz="Сіздің сөздеріңізбен ашықхат">Открытка с вашими словами</span></h3><p><span data-kz="Тапсырыс кезінде мәтінді жазыңыз — ашықхаттың қалай көрінетінін бірден көресіз.">Напишите текст при заказе — и сразу увидите, как будет выглядеть открытка.</span></p><a class="link" href="cart.html"><span data-kz="Байқап көру">Попробовать</span></a></div>
+    <div><a href="delivery.html" class="ph"><img src="img/l/b5.webp" alt="" loading="lazy"></a><h3><span data-kz="Алматы бойынша жеткізу">Доставка по Алматы</span></h3><p><span data-kz="Күнді, уақытты және мекенжайды көрсетіңіз — шоқты дәл уақытында жеткіземіз.">Укажите дату, время и адрес — привезём букет точно к нужному моменту.</span></p><a class="link" href="delivery.html"><span data-kz="Толығырақ">Подробнее</span></a></div>
   </div>
-</section>
+</div></section>
 
-<section class="block" id="faq">
-  <div class="wrap" style="max-width:760px">
-    <div class="sec-h"><h2>Вопросы</h2></div>
-    <details><summary>Можно собрать букет под мой бюджет?</summary><p>Да. Напишите в комментарии к заказу сумму и пожелания по цветам — флорист предложит варианты.</p></details>
-    <details><summary>Можно заказать заранее?</summary><p>Да, выберите нужную дату и время доставки в форме — букет соберём к этому дню.</p></details>
-    <details><summary>Как оплатить?</summary><p>После подтверждения заказа флорист пришлёт удобный способ оплаты.</p></details>
-    <details><summary>Можно ли не говорить получателю, от кого букет?</summary><p>Да, отметьте «Доставить анонимно» в форме заказа.</p></details>
+<section class="blk" style="background:var(--cream)"><div class="wrap split">
+  <div class="ph"><img src="img/l/b4.webp" alt="" loading="lazy"></div>
+  <div class="tx">
+    <h2 class="h-big"><span data-kz="Танысыңыз: Lumea Flore">Знакомьтесь: Lumea Flore</span></h2>
+    <p><span data-kz="Біздің фирмалық қаптамадағы раушан, пион және хризантемадан жасалған авторлық шоқтар. Бұрын бізді Fiorita Flowers деп білетін.">Авторские букеты из роз, пионов и хризантем в нашей фирменной упаковке — брендированные коробки, бумага и атласные ленты. Раньше нас знали как Fiorita Flowers.</span></p>
+    <p><span data-kz="Ерекше шоқ немесе іс-шараға гүлдерді WhatsApp-та талқылаймыз.">Особый букет или цветы для мероприятия обсудим в WhatsApp.</span></p>
+    <a class="btn" href="catalog.html"><span data-kz="Каталогты көру">Смотреть каталог</span></a>
   </div>
-</section>
+</div></section>
+
+<section class="blk"><div class="wrap"><div class="trust">
+  <div><b><span data-kz="Онлайн тапсырыс">Онлайн-заказ</span></b><span data-kz="кез келген уақытта">в любое время</span></div>
+  <div><b><span data-kz="Фирмалық қаптама">Фирменная упаковка</span></b><span data-kz="қораптар мен таспалар">коробки и ленты</span></div>
+  <div><b><span data-kz="Жеткізу">Доставка</span></b><span data-kz="бүкіл Алматы бойынша">по всему Алматы</span></div>
+  <div><b><span data-kz="Ашықхат">Открытка</span></b><span data-kz="сіздің мәтініңізбен">с вашим текстом</span></div>
+</div></div></section>
 </main>
-
-<footer>
-  <div class="wrap ft">
-    <div>© Lumea Flore, Алматы · <a href="https://instagram.com/lumea_flore_" target="_blank" rel="noopener">@lumea_flore_</a></div>
-    <div class="demo">Демо-версия сайта · Kodtau Tech</div>
+<footer class="ftr"><div class="wrap">
+  <div class="cols">
+    <div><h5><span data-kz="Каталог">Каталог</span></h5><ul><li><a href="roses.html"><span data-kz="Раушандар">Розы</span></a></li><li><a href="mixed.html"><span data-kz="Аралас гүл шоқтары">Сборные букеты</span></a></li><li><a href="in-box.html"><span data-kz="Қораптағы">В коробке</span></a></li><li><a href="peonies.html"><span data-kz="Пиондар">Пионы</span></a></li><li><a href="catalog.html"><span data-kz="Барлық каталог">Весь каталог</span></a></li></ul></div>
+    <div><h5><span data-kz="Сатып алушыларға">Покупателям</span></h5><ul>
+      <li><a href="gift-finder.html"><span data-kz="30 секундта гүл шоғы">Букет за 30 секунд</span></a></li>
+      <li><a href="p/bouquet.html"><span data-kz="Бюджетке сай гүл шоғы">Букет под ваш бюджет</span></a></li>
+      <li><a href="delivery.html"><span data-kz="Жеткізу және төлем">Доставка и оплата</span></a></li>
+      <li><a href="about.html"><span data-kz="Біз туралы және байланыс">О нас и контакты</span></a></li>
+      <li><a href="cart.html"><span data-kz="Себет">Корзина</span></a></li></ul></div>
+    <div><h5><span data-kz="Сұрағыңыз бар ма?">Есть вопрос?</span></h5>
+      <p><span data-kz="Ерекше гүл шоғы, үйлену тойы флористикасы немесе іс-шараға гүл керек пе? Жазыңыз — WhatsApp-та жауап береміз.">Нужен особый букет, свадебная флористика или цветы для мероприятия? Напишите — ответим в WhatsApp.</span></p>
+      <a class="btn wa" href="https://wa.me/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg><span data-kz="WhatsApp-та сұрау">Спросить в WhatsApp</span></a>
+      <div class="soc"><a href="https://www.instagram.com/lumea_flore_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>@lumea_flore_</a></div>
+    </div>
   </div>
-</footer>
-
-<div class="bar" id="bar"><div><small id="bc">0 букетов</small><b id="bs">0 ₸</b></div><a class="btn" href="#order">Оформить</a></div>
-
-<script>
-const WA=""; // номер магазина в формате 77XXXXXXXXX
-const B=[
- {id:"b1",n:"Нежнейший",d:"Кремовые розы с эвкалиптом в крафтовой упаковке",p:18900,t:"Розы"},
- {id:"b2",n:"Розы и хризантемы",d:"Пионовидные розы и белые хризантемы",p:15000,t:"Сборные"},
- {id:"b3",n:"Для тёплых признаний",d:"Коралловые розы и хризантемы. Витамины и открытка в подарок",p:15000,t:"Сборные",badge:"Открытка в подарок"},
- {id:"b4",n:"Кустовые розы «Эйлин»",d:"Яркая сборка из кустовых роз с фирменной лентой",p:20700,t:"Розы"},
- {id:"b5",n:"Французские розы",d:"Французские розы с эвкалиптом в фирменной коробке",p:21000,t:"В коробке"},
- {id:"b6",n:"Персиковое облако",d:"Пионовидные розы, хризантемы и эвкалипт",p:32900,t:"Сборные"},
- {id:"b7",n:"Как она",d:"Нежный, неповторимый и изысканный — пионовидные кустовые розы",p:41000,t:"Розы",badge:"Хит"},
- {id:"b8",n:"Ароматные пионы",d:"Розовые пионы с ромашкой — беспроигрышный выбор",p:37500,t:"Пионы",badge:"Сезонный"}
-];
-const fmt=n=>n.toLocaleString("ru-RU").replace(/ |,/g," ")+" ₸";
-const TYPES=["Все","Розы","Сборные","Пионы","В коробке"];
-const BUD=[["Любой бюджет",0,1e9],["до 20 000 ₸",0,20000],["20–35 000 ₸",20000,35000],["от 35 000 ₸",35000,1e9]];
-let ft="Все",fb=0;const cart={};let mode="delivery";
-const plural=(q,a,b,c)=>q%10===1&&q%100!==11?a:(q%10>=2&&q%10<=4&&(q%100<10||q%100>=20)?b:c);
-function chips(){
-  fType.innerHTML=TYPES.map(t=>`<button class="chip${t===ft?" on":""}" data-t="${t}">${t}</button>`).join("");
-  fBudget.innerHTML=BUD.map((b,i)=>`<button class="chip${i===fb?" on":""}" data-b="${i}">${b[0]}</button>`).join("");
-}
-function grid_(){
-  const [,lo,hi]=BUD[fb];
-  const L=B.filter(x=>(ft==="Все"||x.t===ft)&&x.p>=lo&&x.p<hi);
-  grid.innerHTML=L.length?L.map(x=>`<div class="card"><div class="ph" style="position:relative">${x.badge?`<span class="badge">${x.badge}</span>`:""}<img src="img/${x.id}.webp" alt="${x.n}" loading="lazy"></div>
-   <div class="bd"><h3>${x.n}</h3><p>${x.d}</p><div class="row"><span class="price">${fmt(x.p)}</span>
-   <button class="add${cart[x.id]?" in":""}" data-id="${x.id}">${cart[x.id]?"✓ В заказе":"В заказ"}</button></div></div></div>`).join("")
-   :`<p class="empty">В этом бюджете пока нет букетов — напишите нам, соберём под вашу сумму.</p>`;
-}
-function sum_(){
-  const ids=Object.keys(cart);let q=0,s=0;ids.forEach(i=>{const b=B.find(x=>x.id===i);q+=cart[i];s+=cart[i]*b.p});
-  document.getElementById("sum").innerHTML=`<h3>Ваш заказ</h3>`+(ids.length?`<ul>${ids.map(i=>{const b=B.find(x=>x.id===i);return `<li><span>${b.n}</span><span class="qty"><button type="button" data-q="${i}" data-d="-1">−</button>${cart[i]}<button type="button" data-q="${i}" data-d="1">+</button> <b>${fmt(b.p*cart[i])}</b></span></li>`}).join("")}</ul><div class="tot"><span>Итого</span><span>${fmt(s)}</span></div>`:`<p class="none">Пока пусто — выберите букет в каталоге или опишите свой в тексте заказа.</p>`);
-  bc.textContent=q+" "+plural(q,"букет","букета","букетов");bs.textContent=fmt(s);
-  bar.classList.toggle("show",q>0);
-}
-fType.onclick=e=>{const b=e.target.closest(".chip");if(b){ft=b.dataset.t;chips();grid_()}};
-fBudget.onclick=e=>{const b=e.target.closest(".chip");if(b){fb=+b.dataset.b;chips();grid_()}};
-grid.onclick=e=>{const b=e.target.closest(".add");if(!b)return;const id=b.dataset.id;if(cart[id])delete cart[id];else cart[id]=1;grid_();sum_()};
-document.getElementById("sum").onclick=e=>{const b=e.target.closest("[data-q]");if(!b)return;const i=b.dataset.q;cart[i]+= +b.dataset.d;if(cart[i]<=0)delete cart[i];grid_();sum_()};
-document.getElementById("mode").onclick=e=>{const b=e.target.closest("button");if(!b)return;mode=b.dataset.m;
-  document.querySelectorAll("#mode button").forEach(x=>x.classList.toggle("on",x===b));
-  document.querySelectorAll(".dl").forEach(x=>x.classList.toggle("hidden",mode==="pickup"))};
-const di=document.querySelector('input[name=date]');const today=new Date();di.min=today.toISOString().slice(0,10);di.value=di.min;
-document.getElementById("form").onsubmit=e=>{
-  e.preventDefault();const f=new FormData(e.target);
-  const ids=Object.keys(cart);
-  const items=ids.length?ids.map(i=>{const b=B.find(x=>x.id===i);return `• ${b.n} × ${cart[i]} — ${fmt(b.p*cart[i])}`}).join("\n"):"• Букет на выбор флориста";
-  const total=ids.reduce((a,i)=>a+cart[i]*B.find(x=>x.id===i).p,0);
-  const d=new Date(f.get("date")).toLocaleDateString("ru-RU",{day:"numeric",month:"long",weekday:"short"});
-  let t=`Здравствуйте! Хочу заказать:\n${items}`+(total?`\nИтого: ${fmt(total)}`:"")+`\n\n${mode==="delivery"?"Доставка":"Самовывоз"}: ${d}, ${f.get("slot")}`;
-  if(mode==="delivery"){
-    if(f.get("addr"))t+=`\nАдрес: ${f.get("addr")}`;
-    if(f.get("rname")||f.get("rphone"))t+=`\nПолучатель: ${f.get("rname")||""} ${f.get("rphone")||""}`.trimEnd();
-    if(f.get("anon"))t+=`\nДоставить анонимно`;
-  }
-  if(f.get("card"))t+=`\nТекст открытки: «${f.get("card")}»`;
-  if(f.get("name"))t+=`\n\nМеня зовут ${f.get("name")}`;
-  window.open(`https://wa.me/${WA}?text=${encodeURIComponent(t)}`,"_blank");
-};
-chips();grid_();sum_();
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("vis");io.unobserve(x.target)}}),{threshold:.15});
-document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
-</script>
+  <div class="base"><span>© Lumea Flore · Алматы</span><span><span data-kz="Сайттың демо-нұсқасы · Kodtau Tech">Демо-версия сайта · Kodtau Tech</span></span></div>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
 </body>
 </html>
